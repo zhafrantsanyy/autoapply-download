@@ -6,11 +6,11 @@ Aplikasi untuk membantu melamar kerja di **JobStreet** dan **LinkedIn**: mencari
 
 | Laptop | File |
 |---|---|
-| Windows 10 / 11 | [**AutoApply-Setup.exe**](https://github.com/zhafrantsanyy/autoapply-download/releases/latest/download/AutoApply-Setup.exe) |
-| Mac dengan chip M1 ke atas | [**AutoApply-Mac-AppleSilicon.dmg**](https://github.com/zhafrantsanyy/autoapply-download/releases/latest/download/AutoApply-Mac-AppleSilicon.dmg) |
-| Mac Intel | [**AutoApply-Mac-Intel.dmg**](https://github.com/zhafrantsanyy/autoapply-download/releases/latest/download/AutoApply-Mac-Intel.dmg) |
+| Windows 10 / 11 | [**AutoApply-Setup.exe**](https://github.com/zhafrantsanyy/autoapply-download/raw/main/AutoApply-Setup.exe) |
+| Mac dengan chip M1 ke atas | [**AutoApply-Mac-AppleSilicon.dmg**](https://github.com/zhafrantsanyy/autoapply-download/raw/main/AutoApply-Mac-AppleSilicon.dmg) |
+| Mac Intel | [**AutoApply-Mac-Intel.dmg**](https://github.com/zhafrantsanyy/autoapply-download/raw/main/AutoApply-Mac-Intel.dmg) |
 
-Cek jenis Mac di menu Apple > **About This Mac**. Semua versi butuh [Google Chrome](https://www.google.com/chrome/).
+Versi 1.0.0. Cek jenis Mac di menu Apple > **About This Mac**. Semua versi butuh [Google Chrome](https://www.google.com/chrome/).
 
 Panduan lengkap dengan gambar: [Panduan-AutoApply.pdf](Panduan-AutoApply.pdf).
 
